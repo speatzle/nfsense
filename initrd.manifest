@@ -1,0 +1,764 @@
+{
+  "manifest_version": 1,
+  "config": {
+    "name": "initrd",
+    "distribution": "debian",
+    "architecture": "x86-64",
+    "output_format": "cpio",
+    "version": "20261226202732-gda1e956",
+    "release": "trixie"
+  },
+  "packages": [
+    {
+      "type": "deb",
+      "name": "adduser",
+      "version": "3.152",
+      "architecture": "all"
+    },
+    {
+      "type": "deb",
+      "name": "base-files",
+      "version": "13.8+deb13u8",
+      "architecture": "amd64"
+    },
+    {
+      "type": "deb",
+      "name": "base-passwd",
+      "version": "3.6.7",
+      "architecture": "amd64"
+    },
+    {
+      "type": "deb",
+      "name": "bash",
+      "version": "5.2.37-2+b10",
+      "architecture": "amd64"
+    },
+    {
+      "type": "deb",
+      "name": "bsdutils",
+      "version": "1:2.41.5-0+deb13u1",
+      "architecture": "amd64"
+    },
+    {
+      "type": "deb",
+      "name": "btrfs-progs",
+      "version": "6.14-1",
+      "architecture": "amd64"
+    },
+    {
+      "type": "deb",
+      "name": "coreutils",
+      "version": "9.7-3",
+      "architecture": "amd64"
+    },
+    {
+      "type": "deb",
+      "name": "dash",
+      "version": "0.5.12-12",
+      "architecture": "amd64"
+    },
+    {
+      "type": "deb",
+      "name": "debconf",
+      "version": "1.5.91",
+      "architecture": "all"
+    },
+    {
+      "type": "deb",
+      "name": "debianutils",
+      "version": "5.23.2",
+      "architecture": "amd64"
+    },
+    {
+      "type": "deb",
+      "name": "diffutils",
+      "version": "1:3.10-4",
+      "architecture": "amd64"
+    },
+    {
+      "type": "deb",
+      "name": "dmsetup",
+      "version": "2:1.02.205-2",
+      "architecture": "amd64"
+    },
+    {
+      "type": "deb",
+      "name": "dosfstools",
+      "version": "4.2-1.2",
+      "architecture": "amd64"
+    },
+    {
+      "type": "deb",
+      "name": "e2fsprogs",
+      "version": "1.47.2-3+b12",
+      "architecture": "amd64"
+    },
+    {
+      "type": "deb",
+      "name": "findutils",
+      "version": "4.10.0-3",
+      "architecture": "amd64"
+    },
+    {
+      "type": "deb",
+      "name": "gcc-14-base",
+      "version": "14.2.0-19",
+      "architecture": "amd64"
+    },
+    {
+      "type": "deb",
+      "name": "gnutls-bin",
+      "version": "3.8.9-3+deb13u4",
+      "architecture": "amd64"
+    },
+    {
+      "type": "deb",
+      "name": "grep",
+      "version": "3.11-4",
+      "architecture": "amd64"
+    },
+    {
+      "type": "deb",
+      "name": "gzip",
+      "version": "1.13-1+deb13u1",
+      "architecture": "amd64"
+    },
+    {
+      "type": "deb",
+      "name": "hostname",
+      "version": "3.25",
+      "architecture": "amd64"
+    },
+    {
+      "type": "deb",
+      "name": "init-system-helpers",
+      "version": "1.69~deb13u1",
+      "architecture": "all"
+    },
+    {
+      "type": "deb",
+      "name": "kmod",
+      "version": "34.2-2",
+      "architecture": "amd64"
+    },
+    {
+      "type": "deb",
+      "name": "less",
+      "version": "668-1",
+      "architecture": "amd64"
+    },
+    {
+      "type": "deb",
+      "name": "libacl1",
+      "version": "2.3.2-2+b1",
+      "architecture": "amd64"
+    },
+    {
+      "type": "deb",
+      "name": "libatomic1",
+      "version": "14.2.0-19",
+      "architecture": "amd64"
+    },
+    {
+      "type": "deb",
+      "name": "libattr1",
+      "version": "1:2.5.2-3",
+      "architecture": "amd64"
+    },
+    {
+      "type": "deb",
+      "name": "libaudit-common",
+      "version": "1:4.0.2-2+deb13u1",
+      "architecture": "all"
+    },
+    {
+      "type": "deb",
+      "name": "libaudit1",
+      "version": "1:4.0.2-2+deb13u1",
+      "architecture": "amd64"
+    },
+    {
+      "type": "deb",
+      "name": "libblkid1",
+      "version": "2.41.5-0+deb13u1",
+      "architecture": "amd64"
+    },
+    {
+      "type": "deb",
+      "name": "libbsd0",
+      "version": "0.12.2-2",
+      "architecture": "amd64"
+    },
+    {
+      "type": "deb",
+      "name": "libbz2-1.0",
+      "version": "1.0.8-6",
+      "architecture": "amd64"
+    },
+    {
+      "type": "deb",
+      "name": "libc-bin",
+      "version": "2.41-12+deb13u6",
+      "architecture": "amd64"
+    },
+    {
+      "type": "deb",
+      "name": "libc6",
+      "version": "2.41-12+deb13u6",
+      "architecture": "amd64"
+    },
+    {
+      "type": "deb",
+      "name": "libcap-ng0",
+      "version": "0.8.5-4+b1",
+      "architecture": "amd64"
+    },
+    {
+      "type": "deb",
+      "name": "libcap2",
+      "version": "1:2.75-10+deb13u1+b3",
+      "architecture": "amd64"
+    },
+    {
+      "type": "deb",
+      "name": "libcbor0.10",
+      "version": "0.10.2-2",
+      "architecture": "amd64"
+    },
+    {
+      "type": "deb",
+      "name": "libcom-err2",
+      "version": "1.47.2-3+b12",
+      "architecture": "amd64"
+    },
+    {
+      "type": "deb",
+      "name": "libcrypt1",
+      "version": "1:4.4.38-1",
+      "architecture": "amd64"
+    },
+    {
+      "type": "deb",
+      "name": "libcryptsetup12",
+      "version": "2:2.7.5-2",
+      "architecture": "amd64"
+    },
+    {
+      "type": "deb",
+      "name": "libdb5.3t64",
+      "version": "5.3.28+dfsg2-9",
+      "architecture": "amd64"
+    },
+    {
+      "type": "deb",
+      "name": "libdebconfclient0",
+      "version": "0.280",
+      "architecture": "amd64"
+    },
+    {
+      "type": "deb",
+      "name": "libdevmapper1.02.1",
+      "version": "2:1.02.205-2",
+      "architecture": "amd64"
+    },
+    {
+      "type": "deb",
+      "name": "libevent-2.1-7t64",
+      "version": "2.1.13-stable-1~deb13u1",
+      "architecture": "amd64"
+    },
+    {
+      "type": "deb",
+      "name": "libext2fs2t64",
+      "version": "1.47.2-3+b12",
+      "architecture": "amd64"
+    },
+    {
+      "type": "deb",
+      "name": "libfdisk1",
+      "version": "2.41.5-0+deb13u1",
+      "architecture": "amd64"
+    },
+    {
+      "type": "deb",
+      "name": "libffi8",
+      "version": "3.4.8-2",
+      "architecture": "amd64"
+    },
+    {
+      "type": "deb",
+      "name": "libfido2-1",
+      "version": "1.15.0-1+b1",
+      "architecture": "amd64"
+    },
+    {
+      "type": "deb",
+      "name": "libgcc-s1",
+      "version": "14.2.0-19",
+      "architecture": "amd64"
+    },
+    {
+      "type": "deb",
+      "name": "libglib2.0-0t64",
+      "version": "2.84.4-3~deb13u5",
+      "architecture": "amd64"
+    },
+    {
+      "type": "deb",
+      "name": "libgmp10",
+      "version": "2:6.3.0+dfsg-3",
+      "architecture": "amd64"
+    },
+    {
+      "type": "deb",
+      "name": "libgnutls-dane0t64",
+      "version": "3.8.9-3+deb13u4",
+      "architecture": "amd64"
+    },
+    {
+      "type": "deb",
+      "name": "libgnutls30t64",
+      "version": "3.8.9-3+deb13u4",
+      "architecture": "amd64"
+    },
+    {
+      "type": "deb",
+      "name": "libhogweed6t64",
+      "version": "3.10.1-1",
+      "architecture": "amd64"
+    },
+    {
+      "type": "deb",
+      "name": "libidn2-0",
+      "version": "2.3.8-2",
+      "architecture": "amd64"
+    },
+    {
+      "type": "deb",
+      "name": "libjson-c5",
+      "version": "0.18+ds-1",
+      "architecture": "amd64"
+    },
+    {
+      "type": "deb",
+      "name": "libjson-glib-1.0-0",
+      "version": "1.10.6+ds-2",
+      "architecture": "amd64"
+    },
+    {
+      "type": "deb",
+      "name": "libjson-glib-1.0-common",
+      "version": "1.10.6+ds-2",
+      "architecture": "all"
+    },
+    {
+      "type": "deb",
+      "name": "libkmod2",
+      "version": "34.2-2",
+      "architecture": "amd64"
+    },
+    {
+      "type": "deb",
+      "name": "liblastlog2-2",
+      "version": "2.41.5-0+deb13u1",
+      "architecture": "amd64"
+    },
+    {
+      "type": "deb",
+      "name": "liblzma5",
+      "version": "5.8.1-1+deb13u2",
+      "architecture": "amd64"
+    },
+    {
+      "type": "deb",
+      "name": "liblzo2-2",
+      "version": "2.10-3+b1",
+      "architecture": "amd64"
+    },
+    {
+      "type": "deb",
+      "name": "libmd0",
+      "version": "1.1.0-2+b1",
+      "architecture": "amd64"
+    },
+    {
+      "type": "deb",
+      "name": "libmount1",
+      "version": "2.41.5-0+deb13u1",
+      "architecture": "amd64"
+    },
+    {
+      "type": "deb",
+      "name": "libncursesw6",
+      "version": "6.5+20250216-2",
+      "architecture": "amd64"
+    },
+    {
+      "type": "deb",
+      "name": "libnettle8t64",
+      "version": "3.10.1-1",
+      "architecture": "amd64"
+    },
+    {
+      "type": "deb",
+      "name": "libp11-kit0",
+      "version": "0.25.5-3",
+      "architecture": "amd64"
+    },
+    {
+      "type": "deb",
+      "name": "libpam-modules",
+      "version": "1.7.0-5",
+      "architecture": "amd64"
+    },
+    {
+      "type": "deb",
+      "name": "libpam-modules-bin",
+      "version": "1.7.0-5",
+      "architecture": "amd64"
+    },
+    {
+      "type": "deb",
+      "name": "libpam-runtime",
+      "version": "1.7.0-5",
+      "architecture": "all"
+    },
+    {
+      "type": "deb",
+      "name": "libpam0g",
+      "version": "1.7.0-5",
+      "architecture": "amd64"
+    },
+    {
+      "type": "deb",
+      "name": "libpcre2-8-0",
+      "version": "10.46-1~deb13u3",
+      "architecture": "amd64"
+    },
+    {
+      "type": "deb",
+      "name": "libproc2-0",
+      "version": "2:4.0.4-9",
+      "architecture": "amd64"
+    },
+    {
+      "type": "deb",
+      "name": "libreiserfscore0t64",
+      "version": "1:3.6.27-9",
+      "architecture": "amd64"
+    },
+    {
+      "type": "deb",
+      "name": "libseccomp2",
+      "version": "2.6.0-2",
+      "architecture": "amd64"
+    },
+    {
+      "type": "deb",
+      "name": "libselinux1",
+      "version": "3.8.1-1",
+      "architecture": "amd64"
+    },
+    {
+      "type": "deb",
+      "name": "libsemanage-common",
+      "version": "3.8.1-1",
+      "architecture": "all"
+    },
+    {
+      "type": "deb",
+      "name": "libsemanage2",
+      "version": "3.8.1-1",
+      "architecture": "amd64"
+    },
+    {
+      "type": "deb",
+      "name": "libsepol2",
+      "version": "3.8.1-1",
+      "architecture": "amd64"
+    },
+    {
+      "type": "deb",
+      "name": "libsmartcols1",
+      "version": "2.41.5-0+deb13u1",
+      "architecture": "amd64"
+    },
+    {
+      "type": "deb",
+      "name": "libsqlite3-0",
+      "version": "3.46.1-7+deb13u2",
+      "architecture": "amd64"
+    },
+    {
+      "type": "deb",
+      "name": "libss2",
+      "version": "1.47.2-3+b12",
+      "architecture": "amd64"
+    },
+    {
+      "type": "deb",
+      "name": "libssl3t64",
+      "version": "3.5.10-1~deb13u1",
+      "architecture": "amd64"
+    },
+    {
+      "type": "deb",
+      "name": "libsystemd-shared",
+      "version": "262.2-1",
+      "architecture": "amd64"
+    },
+    {
+      "type": "deb",
+      "name": "libsystemd0",
+      "version": "262.2-1",
+      "architecture": "amd64"
+    },
+    {
+      "type": "deb",
+      "name": "libtasn1-6",
+      "version": "4.20.0-2+deb13u1",
+      "architecture": "amd64"
+    },
+    {
+      "type": "deb",
+      "name": "libtinfo6",
+      "version": "6.5+20250216-2",
+      "architecture": "amd64"
+    },
+    {
+      "type": "deb",
+      "name": "libtpms0",
+      "version": "0.9.2-3.2",
+      "architecture": "amd64"
+    },
+    {
+      "type": "deb",
+      "name": "libtss2-esys-3.0.2-0t64",
+      "version": "4.1.3-1.2",
+      "architecture": "amd64"
+    },
+    {
+      "type": "deb",
+      "name": "libtss2-mu-4.0.1-0t64",
+      "version": "4.1.3-1.2",
+      "architecture": "amd64"
+    },
+    {
+      "type": "deb",
+      "name": "libtss2-rc0t64",
+      "version": "4.1.3-1.2",
+      "architecture": "amd64"
+    },
+    {
+      "type": "deb",
+      "name": "libtss2-sys1t64",
+      "version": "4.1.3-1.2",
+      "architecture": "amd64"
+    },
+    {
+      "type": "deb",
+      "name": "libtss2-tcti-cmd0t64",
+      "version": "4.1.3-1.2",
+      "architecture": "amd64"
+    },
+    {
+      "type": "deb",
+      "name": "libtss2-tcti-device0t64",
+      "version": "4.1.3-1.2",
+      "architecture": "amd64"
+    },
+    {
+      "type": "deb",
+      "name": "libtss2-tcti-mssim0t64",
+      "version": "4.1.3-1.2",
+      "architecture": "amd64"
+    },
+    {
+      "type": "deb",
+      "name": "libtss2-tcti-swtpm0t64",
+      "version": "4.1.3-1.2",
+      "architecture": "amd64"
+    },
+    {
+      "type": "deb",
+      "name": "libudev1",
+      "version": "262.2-1",
+      "architecture": "amd64"
+    },
+    {
+      "type": "deb",
+      "name": "libunbound8",
+      "version": "1.26.3-0+deb13u1",
+      "architecture": "amd64"
+    },
+    {
+      "type": "deb",
+      "name": "libunistring5",
+      "version": "1.3-2",
+      "architecture": "amd64"
+    },
+    {
+      "type": "deb",
+      "name": "libuuid1",
+      "version": "2.41.5-0+deb13u1",
+      "architecture": "amd64"
+    },
+    {
+      "type": "deb",
+      "name": "libzstd1",
+      "version": "1.5.7+dfsg-1+deb13u1",
+      "architecture": "amd64"
+    },
+    {
+      "type": "deb",
+      "name": "login.defs",
+      "version": "1:4.17.5-0+deb13u1",
+      "architecture": "all"
+    },
+    {
+      "type": "deb",
+      "name": "logsave",
+      "version": "1.47.2-3+b12",
+      "architecture": "amd64"
+    },
+    {
+      "type": "deb",
+      "name": "mawk",
+      "version": "1.3.4.20250131-1",
+      "architecture": "amd64"
+    },
+    {
+      "type": "deb",
+      "name": "mount",
+      "version": "2.41.5-0+deb13u1",
+      "architecture": "amd64"
+    },
+    {
+      "type": "deb",
+      "name": "ncurses-base",
+      "version": "6.5+20250216-2",
+      "architecture": "all"
+    },
+    {
+      "type": "deb",
+      "name": "ncurses-bin",
+      "version": "6.5+20250216-2",
+      "architecture": "amd64"
+    },
+    {
+      "type": "deb",
+      "name": "openssl",
+      "version": "3.5.10-1~deb13u1",
+      "architecture": "amd64"
+    },
+    {
+      "type": "deb",
+      "name": "openssl-provider-legacy",
+      "version": "3.5.10-1~deb13u1",
+      "architecture": "amd64"
+    },
+    {
+      "type": "deb",
+      "name": "passwd",
+      "version": "1:4.17.5-0+deb13u1",
+      "architecture": "amd64"
+    },
+    {
+      "type": "deb",
+      "name": "perl-base",
+      "version": "5.40.1-6+deb13u1",
+      "architecture": "amd64"
+    },
+    {
+      "type": "deb",
+      "name": "procps",
+      "version": "2:4.0.4-9",
+      "architecture": "amd64"
+    },
+    {
+      "type": "deb",
+      "name": "sed",
+      "version": "4.9-2+deb13u1",
+      "architecture": "amd64"
+    },
+    {
+      "type": "deb",
+      "name": "swtpm",
+      "version": "0.7.1-1.5",
+      "architecture": "amd64"
+    },
+    {
+      "type": "deb",
+      "name": "swtpm-libs",
+      "version": "0.7.1-1.5",
+      "architecture": "amd64"
+    },
+    {
+      "type": "deb",
+      "name": "swtpm-tools",
+      "version": "0.7.1-1.5",
+      "architecture": "amd64"
+    },
+    {
+      "type": "deb",
+      "name": "systemd",
+      "version": "262.2-1",
+      "architecture": "amd64"
+    },
+    {
+      "type": "deb",
+      "name": "systemd-cryptsetup",
+      "version": "262.2-1",
+      "architecture": "amd64"
+    },
+    {
+      "type": "deb",
+      "name": "systemd-repart",
+      "version": "262.2-1",
+      "architecture": "amd64"
+    },
+    {
+      "type": "deb",
+      "name": "systemd-tpm",
+      "version": "262.2-1",
+      "architecture": "amd64"
+    },
+    {
+      "type": "deb",
+      "name": "sysvinit-utils",
+      "version": "3.14-4",
+      "architecture": "amd64"
+    },
+    {
+      "type": "deb",
+      "name": "tar",
+      "version": "1.35+dfsg-3.1",
+      "architecture": "amd64"
+    },
+    {
+      "type": "deb",
+      "name": "tpm-udev",
+      "version": "0.6+nmu1",
+      "architecture": "all"
+    },
+    {
+      "type": "deb",
+      "name": "udev",
+      "version": "262.2-1",
+      "architecture": "amd64"
+    },
+    {
+      "type": "deb",
+      "name": "util-linux",
+      "version": "2.41.5-0+deb13u1",
+      "architecture": "amd64"
+    },
+    {
+      "type": "deb",
+      "name": "zlib1g",
+      "version": "1:1.3.dfsg+really1.3.1-1+deb13u1",
+      "architecture": "amd64"
+    }
+  ],
+  "extension": {}
+}
